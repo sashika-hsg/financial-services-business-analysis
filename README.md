@@ -121,8 +121,4 @@ Queries, examples and learning notes.
 
 Dashboards, reporting concepts and learning exercises.
 
-## 10. Interview Preparation
-
-Business Analyst interview preparation, frameworks and examples.
-
 ---
