@@ -1,103 +1,162 @@
-Financial Services Business Analysis Portfolio
-About This Repository
+# 📊 Financial Services Business Analysis Portfolio
 
-Welcome to my Financial Services Business Analysis Portfolio.
+> A Business Analysis portfolio focused on Financial Services, Superannuation, Process Analysis, Requirements Engineering, and Business Process Improvement.
 
-This repository documents my journey from Senior QA Lead and Test Analyst to Business Analyst, while leveraging more than 12 years of experience in quality engineering, Agile delivery, requirements analysis, stakeholder collaboration, and solution validation.
+---
 
-Throughout my QA career, I have worked closely with business stakeholders, product owners, developers, and delivery teams to understand business needs, analyse requirements, design test strategies, validate solutions, and support successful product delivery. As I continue to expand my Business Analysis capabilities, this repository serves as both a learning journal and a practical portfolio of business analysis artefacts.
+## 👋 About Me
 
-My current focus is on Financial Services and the Australian Superannuation industry, with particular interest in business processes, operational workflows, benefit payments, digital transformation, customer experience, and process improvement.
+I am a Senior QA Lead and Test Analyst with 12+ years of experience across quality engineering, Agile delivery, test automation, requirements analysis, and stakeholder collaboration.
 
-Purpose
+Throughout my career, I have worked closely with business stakeholders, product owners, developers, and delivery teams to understand business needs, analyse requirements, validate solutions, and support successful product delivery.
 
-The purpose of this repository is to:
+This repository documents my transition into Business Analysis while building practical artefacts, industry knowledge, and real-world case studies focused on Financial Services and Australian Superannuation.
 
-Build and document Business Analysis knowledge and best practices
-Develop practical Business Analysis artefacts and case studies
-Explore Financial Services and Superannuation business processes
-Demonstrate requirements analysis and stakeholder thinking
-Showcase process analysis, business rules analysis, and solution design skills
-Create a portfolio that supports professional growth into Business Analysis roles
+---
 
-All examples, process models, business rules, and case studies are either fictional, reconstructed from publicly available industry concepts, or intentionally generalized for educational purposes. No confidential, proprietary, or employer-specific information is included.
+## 🎯 Portfolio Objectives
 
-Areas Covered
-Business Analysis Fundamentals
-BABOK concepts
-Business Analysis planning
-Requirements lifecycle management
-Strategy analysis
-Solution evaluation
-Requirements Engineering
-Business requirements
-Functional requirements
-Non-functional requirements
-User stories
-Acceptance criteria
-Traceability
-Process Analysis
-AS-IS analysis
-TO-BE analysis
-BPMN
-Process mapping
-Gap analysis
-Root cause analysis
-Stakeholder Management
-Stakeholder identification
-Stakeholder analysis
-Communication planning
-Workshop preparation
-Financial Services & Superannuation
-Member lifecycle journeys
-Benefit payment processes
-Rollovers and eRollovers
-Portability
-Compassionate grounds claims
-Retirement and withdrawal journeys
-Business rules analysis
-Regulatory and operational considerations
-Data & Reporting
-SQL for Business Analysts
-Data analysis concepts
-Reporting and insights
-Power BI learning notes
-Repository Structure
-Plain Text
-financial-services-business-analysis/
- 
-├── 01-business-analysis-fundamentals
-├── 02-requirements-engineering
-├── 03-process-analysis
-├── 04-stakeholder-management
-├── 05-user-stories-and-acceptance-criteria
-├── 06-superannuation-domain-knowledge
-├── 07-business-rules-analysis
-├── 08-case-studies
-├── 09-sql-for-business-analysts
-├── 10-power-bi
-├── 11-interview-preparation
-└── resources
-Professional Background
-12+ years of Quality Assurance and Test Analysis experience
-Test Automation Framework Design (Playwright, TypeScript)
-Agile Delivery and Scrum Practices
-Certified Scrum Product Owner (CSPO)
-Financial Services Operations Experience
-Business Process and Requirements Analysis
-End-to-End Software Delivery Lifecycle Experience
-Continuous Learning
+This portfolio has been created to:
 
-This repository is continuously updated as I:
+- Develop Business Analysis capabilities
+- Build practical BA artefacts
+- Document Financial Services domain knowledge
+- Analyse business processes and business rules
+- Create process maps and business case studies
+- Support my transition into a Business Analyst role
 
-Study Business Analysis frameworks and techniques
-Explore Financial Services business processes
-Build case studies and process models
-Prepare for Business Analysis certifications
-Develop practical artefacts that demonstrate real-world analytical thinking
+---
 
-My goal is not only to learn Business Analysis theory but to apply analytical thinking to realistic business scenarios and industry processes.
+## 🧠 Areas of Study
 
-Connect With Me
+### Business Analysis Fundamentals
 
-I regularly share learnings, insights, and portfolio updates on LinkedIn as I continue my transition into Business Analysis within the Financial Services domain.
+- BABOK
+- Business Analysis Planning
+- Requirements Lifecycle Management
+- Strategy Analysis
+- Solution Evaluation
+
+### Requirements Engineering
+
+- Business Requirements
+- Functional Requirements
+- Non-Functional Requirements
+- User Stories
+- Acceptance Criteria
+- Requirement Traceability
+
+### Process Analysis
+
+- AS-IS Analysis
+- TO-BE Analysis
+- BPMN
+- Gap Analysis
+- Root Cause Analysis
+- Process Improvement
+
+### Stakeholder Management
+
+- Stakeholder Identification
+- Stakeholder Analysis
+- Communication Planning
+- Workshop Preparation
+
+### Financial Services & Superannuation
+
+- Member Lifecycle
+- Benefit Payment Journeys
+- Rollovers
+- eRollovers
+- Portability
+- Compassionate Grounds Claims
+- Financial Hardship
+- DASP
+- Retirement Benefits
+- Business Rules Analysis
+
+### Data & Reporting
+
+- SQL for Business Analysts
+- Data Analysis Fundamentals
+- Power BI
+
+---
+
+# 📂 Repository Structure
+
+## 01. Business Analysis Fundamentals
+
+Core BA knowledge, concepts, frameworks and notes.
+
+## 02. Requirements Engineering
+
+Requirements gathering, user stories, acceptance criteria and traceability examples.
+
+## 03. Process Analysis
+
+AS-IS analysis, TO-BE analysis, process maps and BPMN diagrams.
+
+## 04. Stakeholder Management
+
+Stakeholder identification, influence mapping and communication approaches.
+
+## 05. Financial Services Domain Knowledge
+
+Industry concepts and superannuation business processes.
+
+## 06. Business Rules Analysis
+
+Business rule catalogues and decision analysis examples.
+
+## 07. Case Studies
+
+Practical case studies covering process improvement, requirements analysis and business process modelling.
+
+## 08. SQL for Business Analysts
+
+Queries, examples and learning notes.
+
+## 09. Power BI
+
+Dashboards, reporting concepts and learning exercises.
+
+## 10. Interview Preparation
+
+Business Analyst interview preparation, frameworks and examples.
+
+---
+
+# 📈 Learning Roadmap
+
+## December 2026
+
+✅ Build portfolio structure
+
+✅ Requirements Engineering
+
+✅ Process Mapping
+
+✅ BPMN
+
+✅ User Stories
+
+✅ Stakeholder Analysis
+
+## January 2027
+
+✅ Publish portfolio
+
+✅ Begin LinkedIn content sharing
+
+✅ Start applying for BA roles
+
+✅ Continue BABOK learning
+
+## Q1 2027
+
+✅ Complete ECBA / BCS Foundation
+
+✅ SQL Fundamentals
+
+✅ Power BI Fundamentals
